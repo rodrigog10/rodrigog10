@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&width=520&lines=Recife%2C+Brazil;Back-end+developer;Student+at+CESAR+School" alt="Typing SVG" />
 </a>
 
-<p>
-  <a href="https://linkedin.com/in/rodrigobisppo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rodrigobisppo123@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
-</p>
 
 ---
 
