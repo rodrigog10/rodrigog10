@@ -9,10 +9,10 @@
 
 ### skills
 
-| categoria | tecnologias |
+| category | technologies |
 | :--- | :--- |
 | **back-end** | <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=spring" height="48" alt="Spring" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=maven" height="48" alt="Maven" /> |
 | **front-end** | <img src="https://skillicons.dev/icons?i=ts" height="48" alt="TypeScript" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=react" height="48" alt="React" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="Tailwind" /> |
 | **tools** | <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" /> |
 | **IDE** | <img src="https://skillicons.dev/icons?i=idea" height="48" alt="IntelliJ IDEA" /> |
-| **SO** | <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mint" height="48" alt="Linux Mint" /> |
+| **OS** | <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mint" height="48" alt="Linux Mint" /> |
