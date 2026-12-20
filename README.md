@@ -1,4 +1,5 @@
-<img src="https://github.com/user-attachments/assets/0bcf3ed0-544c-4db8-85cf-ba644aa401e1" alt="hello, im Rodrigo" width="80%" />
+<img width="1960" height="480" alt="hello" src="https://github.com/user-attachments/assets/af52d7e6-4927-46df-9d6c-4cfb112b2d2e" />
+
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&width=520&lines=recife%2C+brazil;back-end+developer;student+at+CESAR+School" alt="Typing SVG" />
